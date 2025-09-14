@@ -82,10 +82,16 @@
         <Size>0me,85max</Size>
         <Children>
           <Template src="skin:deck.xml">
-            <SetVariable name="channel">1</SetVariable>
+            <SetVariable name="channel">3</SetVariable>
           </Template>
           <Template src="skin:deck.xml">
+            <SetVariable name="channel">1</SetVariable>
+          </Template>
+		  <Template src="skin:deck.xml">
             <SetVariable name="channel">2</SetVariable>
+          </Template>
+          <Template src="skin:deck.xml">
+            <SetVariable name="channel">4</SetVariable>
           </Template>
         </Children>
       </WidgetGroup>

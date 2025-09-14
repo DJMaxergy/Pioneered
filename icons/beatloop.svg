@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Svg Vector Icons : http://www.onlinewebfonts.com/icon -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   x="0px"
+   y="0px"
+   viewBox="0 0 48 48"
+   enable-background="new 0 0 1000 1000"
+   xml:space="preserve"
+   id="svg2"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="beatloop.svg"
+   width="48"
+   height="48"><defs
+     id="defs14" /><sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     id="namedview12"
+     showgrid="false"
+     inkscape:zoom="16"
+     inkscape:cx="24.782785"
+     inkscape:cy="25.909278"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" /><metadata
+     id="metadata4"> Svg Vector Icons : http://www.onlinewebfonts.com/icon <rdf:RDF><cc:Work
+     rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+       rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title></dc:title></cc:Work></rdf:RDF></metadata><g
+     id="g6"
+     style="fill:#d2d2d2;fill-opacity:1"
+     transform="matrix(0.04897959,0,0,0.04897959,-0.48979596,-0.48979596)"><path
+       d="M 861.5,169.2 C 771.9,71.4 643.1,10 500,10 229.4,10 10,229.4 10,500 l 91.9,0 c 0,-219.9 178.3,-398.1 398.1,-398.1 117.7,0 223.5,51.1 296.4,132.4 l -143.3,143.2 336.9,0 0,-336.9 -128.5,128.6 z"
+       id="path8"
+       style="fill:#d2d2d2;fill-opacity:1"
+       inkscape:connector-curvature="0" /><path
+       d="M 898.1,500 C 898.1,719.9 719.8,898.1 500,898.1 382.3,898.1 276.5,847 203.6,765.7 L 346.9,622.4 10,622.4 10,959.3 138.5,830.8 C 228.1,928.7 356.9,990 500,990 770.6,990 990,770.6 990,500 l -91.9,0 z"
+       id="path10"
+       style="fill:#d2d2d2;fill-opacity:1"
+       inkscape:connector-curvature="0" /></g></svg>

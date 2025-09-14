@@ -66,34 +66,28 @@ WPushButton[value="1"]:hover {
 /************************************************************************/
 
 #Deck {
-  border: 1px solid transparent;
-  border-radius: 2px;
+  margin: 2px;
 }
 
 #Deck[highlight="1"] {
   border: 1px solid #e5e6ea;
 }
 
-#DeckBPMWrapper {
+#TrackBPMContainer {
   border: 2px solid #e5e6ea;
-  border-radius: 5px;
-  margin-bottom: 4px;
-  padding-right: 2px;
-  qproperty-layoutAlignment: 'AlignRight | AlignVCenter';
+  border-radius: 2px;
+  qproperty-layoutAlignment: 'AlignRight | AlignTop';
+  padding-top: -2px;
 }
 
 #DeckBPM {
   font-size: 20px;
+  padding-right: 2px;
+  padding-left: 2px;
 }
 
-#DeckBPMTitleWrapper {
-  padding: 0 2px;
-  qproperty-layoutAlignment: 'AlignRight | AlignVCenter';
-}
-
-#DeckBPMTitle {
-  font-size: 8px;
-  font-weight: bold;
+#DeckBPMValueWrapper {
+	qproperty-layoutAlignment: 'AlignRight | AlignVCenter';
 }
 
 #TrackBPMRangeContainer {
@@ -101,14 +95,44 @@ WPushButton[value="1"]:hover {
   qproperty-layoutAlignment: 'AlignHCenter | AlignTop';
 }
 
-#DeckBPMRangePercent {
-  background-color: #222222;
-  padding: 0px;
+#TrackTempoContainer {
+	qproperty-layoutAlignment: 'AlignTop';
 }
 
-#BPMRangePlusMinus, #RateDisplay {
+#DeckBPMRangePercent {
+  padding: 0px;
+  qproperty-layoutAlignment: 'AlignTop';
+}
+
+#BPMRange,
+#BPMRangePlusMinus {
     font-size: 12px;
     font-weight: bold;
+}
+
+#DeckRangeWrapper {
+	background-color: #d73535;
+	margin-left: 5px;
+	margin-right: 5px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	border-radius: 2px;
+	padding-left: 5px;
+	padding-right: 5px;
+}
+
+WNumberRate {
+	font-size: 20px;
+}
+
+#RateDisplayPercentWrapper {
+	qproperty-layoutAlignment: 'AlignVCenter';
+	padding-left: 2px;
+	padding-right: 2px;
+}
+
+#RateDisplay {
+	qproperty-layoutAlignment: 'AlignVCenter';
 }
 
 #DeckHeader {
@@ -128,17 +152,35 @@ WPushButton[value="1"]:hover {
   margin: 0 2px;
 }
 
-#DeckChannelTitle, #DeckTrackTimeTitle, #DeckTempoTitle {
+#DeckChannelTitle, #DeckTrackTimeTitle, #DeckTempoTitle, #DeckBPMTitle {
   font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding-left: 1px;
+  padding-right: 1px;
+}
+
+#DeckChannelTitleContainer {
+	background-color: #32323c;
+}
+
+#DeckChannelWrapper {
+	qproperty-layoutAlignment: 'AlignHCenter | AlignVCenter';
+}
+
+#DeckChannelIndex {
+  font-size: 20px;
   font-weight: bold;
   text-transform: uppercase;
 }
 
-#DeckPlayingLeft, #DeckPlayingRight {
-  font-size: 12px;
+#DeckChannelIndexPlayIndicatorL,
+#DeckChannelIndexPlayIndicatorR {
+  font-size: 20px;
   font-weight: bold;
-  text-transform: uppercase;
+  color: #d73535;
 }
+
 
 #DeckTrackTimeWrapper {
   qproperty-layoutAlignment: 'AlignLeft | AlignVCenter';
@@ -146,6 +188,8 @@ WPushButton[value="1"]:hover {
 
 #DeckTrackTime {
   font-size: 36px;
+  padding-left: 1px;
+  padding-right: 1px;
 }
 
 #DeckTrackTime[highlight="1"] {
@@ -154,29 +198,12 @@ WPushButton[value="1"]:hover {
 
 #DeckTrackTimeMini {
   font-size: 20px;
+  padding-left: 1px;
+  padding-right: 1px;
 }
 
 #DeckTrackTimeMini[highlight="1"] {
   color: transparent;
-}
-
-#DeckTrackNumberContainer {
-  margin: 0 4px;
-  qproperty-layoutAlignment: 'AlignHCenter | AlignTop';
-}
-
-#TrackNumberWrapper, #DeckChannelTitleWrapper {
-  qproperty-layoutAlignment: 'AlignHCenter | AlignVCenter';
-}
-
-#TrackNumberTitle {
-  font-size: 12px;
-  text-transform: uppercase;
-}
-
-#TrackNumber {
-  font-size: 20px;
-  font-weight: bold;
 }
 
 /************************************************************************/
@@ -256,7 +283,7 @@ WEffectSelector {
 
 #LibraryWrapper QScrollBar:vertical {
   border: 0;
-  width: 4px;
+  width: 30px;
 }
 
 #LibraryWrapper QScrollBar::add-page,
@@ -276,6 +303,7 @@ WEffectSelector {
   font-weight: bold;
   margin: 2px;
   text-transform: uppercase;
+  font-size: 16px;
 }
 
 #LibraryWrapper QTableView,
@@ -285,16 +313,19 @@ WEffectSelector {
   selection-background-color: #e5e6ea;
   color: white;
   selection-color: black;
+  margin: 2px;
+  border: 0px;
 }
 
 #LibraryWrapper WLibrarySidebar {
   background-color: #32323c;
   selection-background-color: #e5e6ea;
-  border-left: 4px solid gray;
+  margin: 2px;
   color: #e5e6ea;
   font-weight: bold;
   selection-color: black;
   text-transform: uppercase;
+  border: 0px;
 }
 
 #LibraryWrapper QPushButton,
@@ -322,6 +353,7 @@ WLabel {
 /* Sidebar (hide/show) */
 #SidebarContainer {
   background-color: #112f5c;
+  margin: 2px;
 }
 #SidebarButton {
   background-color: rgba(0,0,0,0.2);
@@ -348,13 +380,17 @@ WLabel {
 /*     Waveforms                                                        */
 /************************************************************************/
 
-#WaveformInfo {
-  margin-right: 10px;
+
+
+#Waveform_Channel1,
+#Waveform_Channel2,
+#Waveform_Channel3,
+#Waveform_Channel4 {
+  margin: 2px;
 }
 
 #WaveformInfo_Header {
   background-color: #32323c;
-  border-top-right-radius: 10px 25px;
   padding-right: 2px;
 }
 
@@ -368,59 +404,86 @@ WLabel {
   font-size: 16px;
   font-weight: bold;
   text-transform: uppercase;
+  margin-right: 2px;
 }
 
 #WaveformInfo_Data_Container,
+#WaveformInfo_Bars_Container {
+  qproperty-layoutAlignment: 'AlignLeft | AlignCenter';
+}
+
 #WaveformInfo_Key_Container,
-#WaveformInfo_Bars_Container,
-#WaveformInfo_Loopsize_Container {
-  qproperty-layoutAlignment: 'AlignLeft | AlignTop';
+#WaveformInfo_Beatloop_Container,
+#WaveformInfo_Beatjump_Container {
+  qproperty-layoutAlignment: 'AlignLeft | AlignCenter';
+  border: 1px solid #32323c;
 }
 
 #WaveformInfo_Key_Icon {
   background-color: #e5e6ea;
-  border-radius: 2px;
   font-size: 14px;
   margin: 4px;
-  padding: -6px -6px -3px -2px;
+  padding: 0px 0px 0px 0px;
 }
 
-#WaveformInfo_Loop_Icon {
-  color: white;
-  font-size: 20px;
-  font-weight: bold;
-  margin: 2px;
+#WaveformInfo_Beatloop_Icon {
+  image: url(skin:icons/beatloop.svg) no-repeat center center;
+  margin-left: 4px;
+  margin-right: 4px;
+  margin-top: 1px;
+  margin-bottom: 1px;
 }
 
-#WaveformInfo_BeatloopSizeSpinBox {
-  margin: 3px;
-  padding: -4px -4px 0px -8px;
+#WaveformInfo_Beatjump_Icon {
+  image: url(skin:icons/beatjump.svg) no-repeat center center;
+  margin-left: 4px;
+  margin-right: 4px;
+  margin-top: 1px;
+  margin-bottom: 1px;
 }
 
-WBeatSpinBox {
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: bold;
-  background-color: #000000;
-}
-
-WBeatSpinBox::down-arrow,
-WBeatSpinBox::up-arrow,
-WBeatSpinBox::down-button,
-WBeatSpinBox::up-button {
-  width: 0px;
-  height: 0px;
-  color: #000000;
-  background-color: #000000;
-}
-
-#WaveformInfo_KeylockButton {
-  image: url(skin:icons/keylock.svg) no-repeat center center;
-}
-
-#WaveformInfo_QuantizeButton {
-  image: url(skin:icons/quantize.svg) no-repeat center center;
-}
+WBeatSpinBox,
+#spinBoxTransition {
+  color: #e5e6ea;
+  background-color: transparent;
+  font: 16px;
+  }
+  WBeatSpinBox {
+    padding: 0px;
+	margin-right: 2px;
+  }
+  #spinBoxTransition {
+    padding: 0px 0px 0px 0px;
+    margin: 0px 0px 0px 0px;
+  }
+  WBeatSpinBox::down-button,
+  #spinBoxTransition::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right; /* position at the top right corner */
+    padding-right: 0px;
+    padding-top: 0px;
+    border: 0;
+	width: 0px;
+  }
+  WBeatSpinBox::down-arrow,
+  #spinBoxTransition::down-arrow {
+    width: 0px;
+    height: 0px;
+  }
+  WBeatSpinBox::up-button,
+  #spinBoxTransition::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right; /* position at the top right corner */
+    padding-right: 0px;
+    padding-bottom: 0px;
+    border: 0;
+	width: 0px;
+  }
+  WBeatSpinBox::up-arrow,
+  #spinBoxTransition::up-arrow {
+    width: 0px;
+    height: 0px;
+  }
 
 /************************************************************************/
 /*     Tabs                                                             */

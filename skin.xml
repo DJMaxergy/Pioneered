@@ -7,7 +7,7 @@
 		<language>*</language>
 		<license>GPL</license>
 		<attributes>
-			<attribute config_key="[Master],num_decks">2</attribute>
+			<attribute config_key="[Master],num_decks">4</attribute>
 			<attribute config_key="[Master],num_samplers">16</attribute>
 			<attribute persist="true" config_key="[Master],maximize_library">0</attribute>
 			<attribute persist="true" config_key="[Master],skin_settings">0</attribute>
@@ -23,22 +23,6 @@
 	<MinimumSize>480,420</MinimumSize>
 	<SizePolicy>me,me</SizePolicy>
 	<Layout>vertical</Layout>
-
-	<LaunchImageStyle>
-	  QLabel {
-	    image: url(skin:/images/pioneered_logo.png);
-	    margin-bottom: 12px;
-	  }
-
-		QProgressBar {
-	    background-color: #32323c;
-			max-height: 4px;
-	  }
-
-	  QProgressBar::chunk {
-	    background-color: #b6294c;
-	  }
-	</LaunchImageStyle>
 
 	<Children>
 		<SingletonDefinition>
